@@ -1,0 +1,79 @@
+.meals-section {
+  text-align: center;
+  background-color: #ffe6f2;
+  padding: 40px;
+}
+
+.meals-title {
+  background-color: #003366;
+  color: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+}
+
+.people-input {
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.people-input input {
+  margin-left: 10px;
+  padding: 6px 10px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.meals-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  justify-content: center;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.meal-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: white;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  font-size: 1rem;
+}
+
+.meal-option input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin-bottom: 5px;
+}
+
+.meal-option label {
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.meal-option p {
+  margin: 0;
+  color: #333;
+  font-weight: bold;
+}
+
+.total-box {
+  margin-top: 30px;
+  background-color: white;
+  display: inline-block;
+  padding: 10px 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.total-box h3 {
+  margin: 0;
+  color: #333;
+  font-weight: bold;
+}

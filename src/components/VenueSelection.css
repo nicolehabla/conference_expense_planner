@@ -1,0 +1,96 @@
+.venue-wrapper {
+  margin-bottom: 40px;
+}
+
+.section-header {
+  background-color: #0a2342;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+  font-weight: 600;
+  border-radius: 6px 6px 0 0;
+  font-size: 1.1rem;
+  letter-spacing: 0.5px;
+}
+
+.venue-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 0 0 8px 8px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.venue-card {
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.2s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.venue-card:hover {
+  transform: translateY(-4px);
+}
+
+.venue-image {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
+
+.venue-content {
+  padding: 12px;
+  text-align: center;
+}
+
+.venue-content h4 {
+  color: #0a2342;
+  margin-bottom: 4px;
+}
+
+.venue-content p {
+  color: #444;
+  margin: 2px 0;
+  font-size: 0.9rem;
+}
+
+.quantity-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.quantity-controls button {
+  background-color: #1a3b75;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.quantity-controls button:hover {
+  background-color: #294e91;
+}
+
+.quantity-controls span {
+  font-weight: 600;
+  color: #0a2342;
+}
+
+.total-cost {
+  text-align: center;
+  font-weight: 600;
+  margin-top: 20px;
+  background-color: #f4f6fb;
+  padding: 10px;
+  border-radius: 6px;
+}

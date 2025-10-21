@@ -1,0 +1,25 @@
+.landing-container {
+  height: 100vh;
+  background: url("../assets/conference-bg.jpg") no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.landing-content {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 40px;
+  border-radius: 15px;
+  text-align: center;
+}
+.start-button {
+  background-color: #388e3c;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.start-button:hover {
+  background-color: #2e7d32;
+}
